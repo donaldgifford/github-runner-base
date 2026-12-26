@@ -6,4 +6,20 @@
     "github>donaldgifford/renovate-config:mise",
     "github>donaldgifford/renovate-config:ci",
   ],
+  packageRules: [
+    {
+      // GitHub stops sending jobs to old runner versions, so these updates
+      // get their own PR and skip the weekly schedule.
+      matchDatasources: ["docker"],
+      matchPackageNames: ["ghcr.io/actions/actions-runner"],
+      groupName: null,
+      schedule: ["at any time"],
+      prPriority: 10,
+      // The shared :docker preset adds dont-release, and addLabels merges, so
+      // it cannot be replaced from here.
+      prBodyNotes: [
+        "**Before merging:** replace the `dont-release` label with `patch`, or no new image is published.",
+      ],
+    },
+  ],
 }
