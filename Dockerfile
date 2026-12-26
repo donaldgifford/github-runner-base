@@ -7,7 +7,7 @@
 # reproducible and a base-image bump arrives as a reviewable PR. Renovate's
 # dockerfile manager (pinDigests: true, via the shared :docker preset) bumps
 # the tag and the digest together — do not hand-edit one without the other.
-FROM ghcr.io/actions/actions-runner:2.337.0@sha256:e5496277be5d09bc968b3d64911b74e219ac4a3f2edce956a3ecf9271bea1ef4
+FROM ghcr.io/actions/actions-runner:2.339.1@sha256:c42d2486c3e48af611257202bf1616cceaa916d5b56d5a1c84a5a138d206e84f
 
 # Switch to root to install packages
 USER root

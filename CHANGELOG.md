@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format is
 based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [unreleased]
+
+### Miscellaneous Tasks
+
+- *(renovate)* Open actions-runner updates right away
+
+## [0.3.1] - 2026-12-26
+
+### Bug Fixes
+
+- *(docker)* Update actions-runner to 2.339.1
+
 ## [0.3.0] - 2026-09-27
 
 ### Features
